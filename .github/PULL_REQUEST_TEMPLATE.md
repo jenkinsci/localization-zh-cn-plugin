@@ -12,7 +12,3 @@
 - [ ] [Know translation specification](https://github.com/jenkins-zh/translation-spec/blob/master/specification.md)
 
 Here is [an online tool](https://native2ascii.net/) which can help you to do the review work.
-
-### Desired reviewers
-
-@jenkinsci/chinese-localization-sig
