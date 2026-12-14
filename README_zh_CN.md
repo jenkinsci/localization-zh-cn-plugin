@@ -12,6 +12,6 @@
 
 欢迎提交 PR。遇到问题、发现缺失的翻译或有疑问，请提交 [GitHub Issue](https://github.com/jenkinsci/localization-zh-cn-plugin/issues)，或者到 [community.jenkins.io](https://community.jenkins.io/) 提问。
 
-所有的中文字符都需要转为 ASCII，这样难以阅读，你可以使用这个[在线工具](https://native2ascii.net/)进行快速地转化。
+翻译文件使用 UTF-8 编码，请直接书写中文（由 `PropertiesEncodingTest` 检查）。
 
 注意，每位贡献者都应该遵循[翻译规范](https://github.com/jenkins-zh/translation-spec/blob/master/specification.md)。
