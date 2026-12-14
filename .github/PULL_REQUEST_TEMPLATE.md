@@ -11,4 +11,4 @@
 
 - [ ] [Know translation specification](https://github.com/jenkins-zh/translation-spec/blob/master/specification.md)
 
-Here is [an online tool](https://native2ascii.net/) which can help you to do the review work.
+翻译文件使用 UTF-8 编码，请直接书写中文（由 `PropertiesEncodingTest` 检查）。
